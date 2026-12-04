@@ -1,0 +1,4 @@
+arm,customers,avg_recency_months,avg_past_year_spend,bought_mens_pct,bought_womens_pct,new_customer_pct,urban_pct,suburban_pct,rural_pct,web_pct,phone_pct,multichannel_pct
+mens_email,21307,5.774,242.84,55.09,55.14,50.15,40.19,44.59,15.22,44.54,43.37,12.09
+womens_email,21387,5.768,242.54,54.89,55.01,50.32,40.01,45.12,14.87,43.74,44.2,12.06
+control,21306,5.75,240.88,55.32,54.76,50.2,40.09,45.18,14.73,43.99,43.78,12.23

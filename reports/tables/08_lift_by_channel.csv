@@ -1,0 +1,7 @@
+segment,arm,customers,control_customers,visit_rate_pct,control_visit_rate_pct,visit_lift_pp,visit_lift_ci95_pp,conversion_rate_pct,control_conversion_rate_pct,conversion_lift_pp,conversion_lift_ci95_pp,spend_per_customer,control_spend_per_customer,incremental_spend_per_customer,incremental_spend_ci95,incremental_revenue
+Web,mens_email,9490,9373,19.442,11.885,7.556,1.031,1.296,0.576,0.72,0.274,1.5218,0.6714,0.8504,0.4533,8070.76
+Web,womens_email,9354,9373,16.453,11.885,4.568,0.997,0.919,0.576,0.343,0.247,1.0877,0.6714,0.4163,0.3918,3894.23
+Phone,mens_email,9240,9327,16.277,8.717,7.56,0.946,1.082,0.536,0.546,0.258,1.2085,0.6445,0.5641,0.4029,5212.05
+Phone,womens_email,9454,9327,13.18,8.717,4.463,0.89,0.709,0.536,0.173,0.225,0.8769,0.6445,0.2325,0.3517,2197.8
+Multichannel,mens_email,2577,2606,21.149,12.855,8.294,2.034,1.707,0.691,1.017,0.593,1.8249,0.6157,1.2091,0.8181,3115.93
+Multichannel,womens_email,2579,2606,17.565,12.855,4.71,1.951,1.396,0.691,0.705,0.553,1.7733,0.6157,1.1575,0.8987,2985.28

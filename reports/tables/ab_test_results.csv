@@ -1,0 +1,10 @@
+comparison,metric,treatment_customers,baseline_customers,treatment_value,control_value,difference,ci95_low,ci95_high,relative_lift_pct,z,p_value,p_value_bonferroni,significant_5pct
+mens_email vs control,visit_rate,21307,21306,0.182757,0.106167,0.07659,0.069954,0.083226,72.140462,22.486041,0.0,0.0,True
+mens_email vs control,conversion_rate,21307,21306,0.012531,0.005726,0.006805,0.005,0.00861,118.842188,7.385114,0.0,0.0,True
+mens_email vs control,spend_per_customer,21307,21306,1.422617,0.652789,0.769827,0.485149,1.054505,117.928877,5.30014,0.0,1e-06,True
+womens_email vs control,visit_rate,21387,21306,0.1514,0.106167,0.045233,0.038894,0.051572,42.605507,13.949181,0.0,0.0,True
+womens_email vs control,conversion_rate,21387,21306,0.008837,0.005726,0.003111,0.001499,0.004723,54.331304,3.779561,0.000157,0.001414,True
+womens_email vs control,spend_per_customer,21387,21306,1.077202,0.652789,0.424412,0.168965,0.67986,65.015186,3.256372,0.001128,0.010156,True
+mens_email vs womens_email,visit_rate,21307,21387,0.182757,0.1514,0.031356,0.024285,0.038428,20.71095,8.684558,0.0,0.0,True
+mens_email vs womens_email,conversion_rate,21307,21387,0.012531,0.008837,0.003694,0.001744,0.005644,41.800258,3.712584,0.000205,0.001846,True
+mens_email vs womens_email,spend_per_customer,21307,21387,1.422617,1.077202,0.345415,0.032571,0.658259,32.065952,2.164018,0.030463,0.274167,False

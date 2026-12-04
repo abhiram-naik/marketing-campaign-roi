@@ -1,0 +1,5 @@
+segment,arm,customers,control_customers,visit_rate_pct,control_visit_rate_pct,visit_lift_pp,visit_lift_ci95_pp,conversion_rate_pct,control_conversion_rate_pct,conversion_lift_pp,conversion_lift_ci95_pp,spend_per_customer,control_spend_per_customer,incremental_spend_per_customer,incremental_spend_ci95,incremental_revenue
+New (first purchase in last 12 months),mens_email,10686,10695,15.413,7.882,7.531,0.854,1.114,0.374,0.74,0.23,1.3325,0.3724,0.96,0.3662,10258.77
+New (first purchase in last 12 months),womens_email,10763,10695,12.924,7.882,5.042,0.814,0.901,0.374,0.527,0.213,1.1047,0.3724,0.7323,0.3311,7881.61
+Existing,mens_email,10621,10611,21.156,13.373,7.783,1.011,1.393,0.773,0.621,0.278,1.5133,0.9354,0.578,0.4364,6138.59
+Existing,womens_email,10624,10611,17.385,13.373,4.012,0.969,0.866,0.773,0.093,0.242,1.0493,0.9354,0.114,0.3894,1210.68

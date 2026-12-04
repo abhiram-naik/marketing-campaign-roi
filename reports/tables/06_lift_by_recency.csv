@@ -1,0 +1,9 @@
+segment,arm,customers,control_customers,visit_rate_pct,control_visit_rate_pct,visit_lift_pp,visit_lift_ci95_pp,conversion_rate_pct,control_conversion_rate_pct,conversion_lift_pp,conversion_lift_ci95_pp,spend_per_customer,control_spend_per_customer,incremental_spend_per_customer,incremental_spend_ci95,incremental_revenue
+01-03 months,mens_email,7469,7438,22.279,13.781,8.498,1.226,1.633,0.901,0.733,0.359,1.9911,0.9436,1.0476,0.5834,7824.51
+01-03 months,womens_email,7486,7438,18.181,13.781,4.4,1.173,1.176,0.901,0.275,0.325,1.3022,0.9436,0.3586,0.474,2684.48
+04-06 months,mens_email,4673,4766,18.125,10.575,7.55,1.408,1.049,0.546,0.503,0.359,1.0076,0.5192,0.4884,0.4795,2282.23
+04-06 months,womens_email,4753,4766,14.622,10.575,4.047,1.331,0.799,0.546,0.254,0.328,1.1847,0.5192,0.6655,0.5556,3163.04
+07-09 months,mens_email,4688,4699,15.23,8.193,7.037,1.293,1.131,0.34,0.79,0.345,1.181,0.5759,0.6051,0.5409,2836.65
+07-09 months,womens_email,4627,4699,13.573,8.193,5.379,1.261,0.67,0.34,0.329,0.288,0.8754,0.5759,0.2995,0.548,1385.74
+10-12 months,mens_email,4477,4403,14.943,7.904,7.039,1.314,0.96,0.295,0.665,0.328,1.1603,0.3882,0.7721,0.5626,3456.61
+10-12 months,womens_email,4521,4403,12.254,7.904,4.35,1.244,0.708,0.295,0.413,0.292,0.7982,0.3882,0.41,0.4318,1853.64

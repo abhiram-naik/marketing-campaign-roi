@@ -1,0 +1,4 @@
+buyer_type,customers,recommend_mens_pct,recommend_womens_pct,avg_predicted_visit_uplift_pp
+Men's only,14366,100.0,0.0,7.263
+Women's only,14425,54.1,45.9,7.431
+Both,3209,100.0,0.0,14.065

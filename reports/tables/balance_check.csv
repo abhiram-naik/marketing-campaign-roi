@@ -1,0 +1,23 @@
+arm,attribute,treatment_mean,control_mean,smd,balanced
+mens_email,Months since last purchase,5.773642,5.749695,0.006832,True
+mens_email,Past-year spend (USD),242.835931,240.882653,0.007613,True
+mens_email,Bought men's merchandise,0.550946,0.553224,-0.004582,True
+mens_email,Bought women's merchandise,0.551415,0.547639,0.007589,True
+mens_email,New customer,0.501525,0.501971,-0.000892,True
+mens_email,Lives urban,0.401887,0.40092,0.001972,True
+mens_email,Lives suburban,0.44591,0.451751,-0.011743,True
+mens_email,Lives rural,0.152204,0.147329,0.013659,True
+mens_email,Bought via web,0.445394,0.439923,0.011014,True
+mens_email,Bought via phone,0.43366,0.437764,-0.008276,True
+mens_email,Bought via multichannel,0.120946,0.122313,-0.004182,True
+womens_email,Months since last purchase,5.76785,5.749695,0.00518,True
+womens_email,Past-year spend (USD),242.536633,240.882653,0.006511,True
+womens_email,Bought men's merchandise,0.548932,0.553224,-0.008631,True
+womens_email,Bought women's merchandise,0.550101,0.547639,0.004946,True
+womens_email,New customer,0.50325,0.501971,0.002557,True
+womens_email,Lives urban,0.400056,0.40092,-0.001763,True
+womens_email,Lives suburban,0.451209,0.451751,-0.001089,True
+womens_email,Lives rural,0.148735,0.147329,0.003959,True
+womens_email,Bought via web,0.437368,0.439923,-0.005148,True
+womens_email,Bought via phone,0.442044,0.437764,0.008623,True
+womens_email,Bought via multichannel,0.120587,0.122313,-0.005283,True

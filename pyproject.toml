@@ -1,0 +1,9 @@
+[project]
+name = "marketing-campaign-roi"
+version = "1.0.0"
+description = "Marketing campaign ROI: A/B test analysis, incremental revenue and uplift targeting on the Hillstrom MineThatData email experiment (Python + SQL/DuckDB + scikit-learn + Power BI)"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

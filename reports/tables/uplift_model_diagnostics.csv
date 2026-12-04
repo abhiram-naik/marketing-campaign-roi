@@ -1,0 +1,4 @@
+arm,test_customers,test_visit_rate,visit_model_roc_auc
+mens_email,10654,0.181622,0.629864
+womens_email,10693,0.155522,0.626565
+control,10653,0.10598,0.658981

@@ -1,0 +1,7 @@
+segment,arm,customers,control_customers,visit_rate_pct,control_visit_rate_pct,visit_lift_pp,visit_lift_ci95_pp,conversion_rate_pct,control_conversion_rate_pct,conversion_lift_pp,conversion_lift_ci95_pp,spend_per_customer,control_spend_per_customer,incremental_spend_per_customer,incremental_spend_ci95,incremental_revenue
+Urban,mens_email,8563,8542,17.646,9.682,7.964,1.022,1.226,0.562,0.664,0.282,1.3285,0.592,0.7365,0.4255,6306.71
+Urban,womens_email,8556,8542,14.376,9.682,4.694,0.973,0.923,0.562,0.361,0.257,1.2611,0.592,0.6691,0.4209,5725.12
+Suburban,mens_email,9501,9625,17.335,9.901,7.434,0.967,1.242,0.499,0.743,0.263,1.4733,0.6694,0.8038,0.4497,7637.36
+Suburban,womens_email,9650,9625,14.788,9.901,4.886,0.926,0.756,0.499,0.258,0.223,0.8466,0.6694,0.1772,0.3708,1709.7
+Rural,mens_email,3243,3139,22.695,15.355,7.34,1.915,1.357,0.828,0.528,0.509,1.5226,0.7671,0.7555,0.7046,2450.09
+Rural,womens_email,3181,3139,18.265,15.355,2.909,1.842,1.163,0.828,0.335,0.489,1.282,0.7671,0.5148,0.6344,1637.71

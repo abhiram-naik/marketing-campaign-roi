@@ -1,0 +1,9 @@
+policy,share_emailed_pct,revenue_per_1000_customers,net_profit_per_1000_customers,profit_vs_mens_to_all_per_1000,profit_vs_mens_to_all_ci95_low,profit_vs_mens_to_all_ci95_high
+No e-mail,0.0,593.8618,237.5447,-255.0015,-402.0966,-104.1926
+Everyone: women's e-mail,100.0,1196.8793,378.7517,-113.7946,-303.9383,74.9582
+Everyone: men's e-mail,100.0,1481.3657,492.5463,0.0,0.0,0.0
+Everyone: model's best e-mail,100.0,1404.1209,461.6484,-30.8979,-128.442,57.967
+Top 10%: model's best e-mail,10.0,689.9323,265.9729,-226.5734,-367.2592,-79.9186
+Top 20%: model's best e-mail,20.0,731.4782,272.5913,-219.955,-354.4629,-86.5375
+Top 30%: model's best e-mail,30.0,855.4394,312.1757,-180.3705,-305.2543,-50.0946
+Top 50%: model's best e-mail,50.0,1002.2966,350.9187,-141.6276,-253.3831,-30.4227

@@ -1,0 +1,4 @@
+arm,buyers,avg_order_value,median_order_value,p90_order_value,max_order_value,orders_at_499
+mens_email,267,113.53,66.98,262.79,499.0,6.0
+womens_email,189,121.89,94.71,268.04,499.0,4.0
+control,122,114.0,88.37,226.88,499.0,2.0
