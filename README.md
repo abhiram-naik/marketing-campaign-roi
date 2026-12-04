@@ -54,6 +54,24 @@ purchase data before trying to target an expensive channel.
 | ![Naive vs incremental](reports/figures/03_naive_vs_incremental.png) | ![Break-even cost](reports/figures/04_break_even_cost.png) |
 | ![Uplift deciles](reports/figures/05_uplift_deciles.png) | ![Targeting vs cost](reports/figures/06_targeting_vs_cost.png) |
 
+## Power BI dashboard
+
+A 3-page Power BI report ([`powerbi/MarketingCampaignROI.pbix`](powerbi/MarketingCampaignROI.pbix)) built on the
+aggregated tables in `reports/tables/`. Data model, pages and refresh steps are in
+[`powerbi/DASHBOARD_SPEC.md`](powerbi/DASHBOARD_SPEC.md); the DAX is in [`powerbi/measures.dax`](powerbi/measures.dax).
+
+**1. Experiment results: did the e-mail campaign work?**
+
+![Experiment results](powerbi/screenshots/page1_experiment_results.png)
+
+**2. ROI and attribution: was it worth the money?**
+
+![ROI and attribution](powerbi/screenshots/page2_roi_attribution.png)
+
+**3. Uplift targeting: should we target, or e-mail everyone?**
+
+![Uplift targeting](powerbi/screenshots/page3_uplift_targeting.png)
+
 ## Method
 
 ### 1. Check the experiment before trusting it
@@ -127,7 +145,7 @@ sql/views.sql           customer_segments (stacked slices), arm_stats, segment_l
 sql/analysis/01..12     one file per business question, each with a header comment
 reports/                FINDINGS.md, figures/, tables/
 notebooks/              analysis_walkthrough.ipynb (executed, with outputs)
-powerbi/                dashboard spec and DAX measures
+powerbi/                Power BI dashboard (.pbix), spec, DAX measures, screenshots
 tests/                  43 tests: cleaning, validation, statistics by hand, ROI, uplift on planted data, SQL, results
 ```
 

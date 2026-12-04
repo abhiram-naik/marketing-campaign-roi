@@ -1,0 +1,49 @@
+-- DAX measures used in MarketingCampaignROI.pbix (all live in the Overview table).
+-- KPI cards use FORMAT() text measures so the card shows exactly "+7.7 pts", "$0.77", "208%".
+
+Total Customers = SUM ( Overview[customers] )                        -- format #,0
+
+Customers Text = FORMAT ( SUM ( Overview[customers] ), "#,0" )
+
+Men Visit Lift Text =
+    FORMAT (
+        CALCULATE ( MAX ( 'Lift Overall'[visit_lift_pp] ), 'Lift Overall'[arm] = "mens_email" ),
+        "+0.0"
+    ) & " pts"
+
+Men Revenue Per Email Text =
+    FORMAT (
+        CALCULATE ( MAX ( 'Lift Overall'[incremental_spend_per_customer] ), 'Lift Overall'[arm] = "mens_email" ),
+        "$0.00"
+    )
+
+Incremental Revenue Text = FORMAT ( SUM ( ROI[incremental_revenue] ) / 1000, "$0.0" ) & "K"
+
+Incremental Share Text =
+    FORMAT (
+        DIVIDE ( SUM ( ROI[incremental_revenue] ), SUM ( ROI[revenue_from_emailed_customers] ) ),
+        "0%"
+    )
+
+Men ROI Text =
+    FORMAT ( CALCULATE ( MAX ( ROI[incremental_roi_pct] ), ROI[arm] = "mens_email" ) / 100, "0%" )
+
+Men Break Even Text =
+    FORMAT ( CALCULATE ( MAX ( ROI[break_even_cost_per_email] ), ROI[arm] = "mens_email" ), "$0.00" )
+
+SRM p Text = FORMAT ( MAX ( SRM[p_value] ), "0.00" )
+
+-- Revenue split used by the stacked bar on page 2
+Revenue Anyway =
+    SUM ( ROI[revenue_from_emailed_customers] ) - SUM ( ROI[incremental_revenue] )   -- format $#,0
+
+Revenue Caused By Email = SUM ( ROI[incremental_revenue] )                          -- format $#,0
+
+Best Targeted Gap Text =
+    FORMAT (
+        CALCULATE (
+            MAX ( Policies[profit_vs_mens_to_all_per_1000] ),
+            Policies[policy] = "Everyone: model's best e-mail"
+        ),
+        "$0"
+    ) & " per 1,000"
